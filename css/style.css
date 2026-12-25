@@ -1,0 +1,435 @@
+* { 
+    box-sizing: border-box;
+
+}
+
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background-color: #f8f6f0;
+    color: #29362f;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1 {
+    margin-top: 0;
+    color: #315446;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: 400;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+
+
+}
+
+.inicio {
+    display: grid;
+    gap: 32px;
+    align-items: center;
+
+}
+
+
+
+.inicio img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+@media (min-width: 768px) {
+    .inicio {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #F8F6F0;
+    padding: 16px 0;
+    max-width: 1100px;
+    margin: 0 auto 32px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* ===== MARCA: ALINHAMENTO E TIPOGRAFIA ===== */
+.marca {
+    color: #315446;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+/* ===== MARCA: FOLHA DELICADA ===== */
+.marca-folha {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+.marca span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px; 
+}
+
+.cabecalho nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px
+
+}
+
+.cabecalho nav a {
+    color: #315446;
+}    
+ .massagens {
+    padding: 32px;
+ }   
+
+ h2 {
+    color: #315446;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.lista-massagens {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.cartao-massagem {
+    border: 1px solid #A8B7A1;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.cartao-massagem img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3/2;
+    object-fit: cover; 
+}
+
+.cartao-conteudo {
+    padding: 20px;
+}
+
+.cartao-conteudo h3 {
+    margin: 0 0 12px;
+    color: #315446;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.cartao-conteudo p {
+    margin: 0;
+    
+}
+
+@media (min-width: 768px) {
+    .lista-massagens {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .lista-massagens {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+.sobre {
+    padding: 64px 32px 0;
+
+}
+
+.sobre  p {
+    max-width: 65ch;
+
+}
+section[id] {
+  scroll-margin-top: 220px;
+}
+
+@media (min-width: 768px) {
+  section[id] {
+    scroll-margin-top: 120px;
+  }
+}
+
+.atendimento, .contato {
+    padding: 64px 32px 0;
+}
+
+.atendimento p, .contato p {
+    max-width: 65ch;
+}
+.acoes-contato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 20px;
+    border: 1px solid #315446;
+    border-radius: 8px;
+    background-color: #315446;
+    color: #f8f6f0;
+    text-decoration: none;
+}
+.botao-email {
+    background-color: transparent;
+    color: #315446;
+}
+
+/* ===== BOTÕES: AO PASSAR O MOUSE ===== */
+
+.botao:hover {
+    background-color: #29362f;
+    color: #f8f6f0;
+    border-color: #29362f;
+}
+
+/* ===== BOTÕES: FOCO PELO TECLADO ===== */
+.botao:focus-visible {
+  outline: 3px solid #315446;
+  outline-offset: 4px;
+}
+
+/* ===== MARCA: SUBLINHADO FINO PERMANENTE ===== */
+.marca .marca-nome {
+    display: block;
+    width: fit-content;
+    margin-bottom: 4px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid currentColor;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: normal;
+    line-height: 1.2;
+}
+
+/* ===== IMAGENS: ZOOM SUAVE AO ENTRAR NA TELA ===== */
+.zoom-entrada {
+    animation: zoom-suave 800ms ease-out;
+}
+
+@keyframes zoom-suave {
+    from {
+        transform: scale(0.96);
+    }
+    to{
+        transform: scale(1);
+    }
+
+}
+/* ===== PREFERÊNCIA POR MOVIMENTOS REDUZIDOS ===== */
+@media (prefers-reduced-motion: reduce) {
+    .zoom-entrada {
+        animation: none;
+        transform: none;
+    }
+}
+
+/* ===== DÚVIDAS: ESPAÇAMENTO DA SEÇÃO ===== */
+.duvidas {
+  padding: 64px 32px 0;
+}
+
+/* ===== DÚVIDAS: SEPARAÇÃO DAS PERGUNTAS ===== */
+.duvida {
+  padding: 16px 0;
+  border-bottom: 1px solid #A8B7A1;
+}
+
+/* ===== PERGUNTAS CLICÁVEIS ===== */
+.duvida summary {
+    min-height: 44px;
+    padding: 8px 0;
+    color: #315446;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+/* ===== FOCO PELO TECLADO ===== */
+.duvida summary:focus-visible {
+  outline: 3px solid #315446;
+  outline-offset: 4px;
+}
+
+/* ===== TEXTO DAS RESPOSTAS ===== */
+.duvida p {
+    max-width: 65ch;
+    margin: 12px 0;
+}
+
+/* ===== RODAPÉ: ESPAÇAMENTO E SEPARAÇÃO ===== */
+
+.rodape {
+    max-width: 1100px;
+    margin: 64px auto 0;
+    padding: 24px 32px;
+    border-top: 1px solid #A8B7A1;
+    color: #315446;
+}
+
+/* ===== RODAPÉ: TEXTOS ===== */
+.rodape p {
+    margin: 6px 0;
+}
+
+/* ===== RODAPÉ: NOME DA MARCA ===== */
+.rodape-marca {
+    font-family: Georgia, serif;
+    font-size: 22px;
+
+}
+
+/* ===== RODAPÉ: NOTA SOBRE AS IMAGENS ===== */
+.rodape .nota-imagens {
+    font-size: 14px;
+    color: #29362f;
+}
+
+/* ===== MENU: LINKS ADICIONAIS ===== */
+.menu-extra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* ===== MENU: BOTÃO COMPACTO ===== */
+.menu-mais {
+  display: none;
+  position: relative;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  flex-shrink: 0;
+  border: 1px solid #315446;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #315446;
+  font: inherit;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ===== MENU: ÁREA DE TOQUE AMPLIADA ===== */
+.menu-mais::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}
+
+/* ===== MENU: FOCO PELO TECLADO ===== */
+.menu-principal a:focus-visible,
+.menu-mais:focus-visible {
+  outline: 3px solid #315446;
+  outline-offset: 4px;
+}
+/* ===== MENU: ORGANIZAÇÃO NO CELULAR ===== */
+
+@media (max-width: 767px) {
+  /* ===== CELULAR: CABEÇALHO COMPACTO ===== */
+  .cabecalho {
+    padding: 10px 0;
+    row-gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  /* ===== CELULAR: BOTÃO MAIS E MENU EM TELAS ESTREITAS ===== */
+  .menu-mais {
+    width: auto;
+    padding: 0 8px;
+    font-size: 14px;
+  }
+
+  /* ===== CELULAR: TÍTULO DA CAPA ===== */
+  .inicio h1 {
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  /* ===== CELULAR: SEÇÕES ALINHADAS À CAPA, COM MARGEM LATERAL DE 20PX DO BODY ===== */
+  .sobre,
+  .massagens,
+  .atendimento,
+  .contato,
+  .duvidas,
+  .rodape {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* ===== CELULAR: NAVEGAÇÃO PRINCIPAL ===== */
+  .cabecalho .menu-principal {
+    width: 100%;
+    align-items: center;
+    gap: clamp(8px, 3vw, 12px);
+    font-size: clamp(14px, 4.2vw, 16px);
+  }
+
+  .menu-principal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .menu-extra {
+    flex-basis: 100%;
+    gap: 12px;
+  }
+
+  /* BOTÃO VISÍVEL NO CELULAR */
+  .menu-principal.menu-ativo .menu-mais {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* LINKS ADICIONAIS FECHADOS */
+  .menu-principal.menu-ativo .menu-extra {
+    display: none;
+  }
+
+  /* LINKS ADICIONAIS ABERTOS */
+  .menu-principal.menu-ativo .menu-extra.aberto {
+    display: flex;
+  }
+}
